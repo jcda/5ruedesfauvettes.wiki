@@ -1,5 +1,13 @@
 
-Presents : Melanie, Camille, M.T. ,Monsieur Calmette, jc
+Presents : 
+
+* Melanie L.
+* Camille B.
+* M.T. A.
+* Monsieur Calmette, 
+* jcda
+
+
 # Exterieur
 
 1. Une coupe de haie par an par un professionnel est necessaire, les autres seront assurees par les co-proprietaires presents.
